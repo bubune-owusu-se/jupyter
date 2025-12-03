@@ -1,0 +1,7 @@
+jupyter
+plotly>=5.0.0
+pandas
+numpy
+scipy
+ipywidgets
+notebook

@@ -1,0 +1,119 @@
+================================================================================
+  D6T-32L-01A THERMAL DATA VIEWER - SETUP INSTRUCTIONS FOR WINDOWS
+================================================================================
+
+🚀 QUICKEST WAY TO GET STARTED:
+================================
+
+1. Open File Explorer and go to:
+   C:\Users\bubun\CascadeProjects\arduino-jupyter
+
+2. Double-click: setup.bat
+   (This installs everything automatically)
+
+3. Wait for "Setup Complete!" message
+
+4. Double-click: launch.bat
+   (This opens Jupyter in your browser)
+
+5. In your browser, click: thermal_viewer.ipynb
+
+6. Click menu: Cell → Run All
+
+7. You're done! The viewer is ready to use.
+
+
+📝 IMPORTANT PATH NOTE:
+======================
+
+When you run the notebook, you'll see a directory input field.
+
+The default path in the notebook is:
+   C:\Users\bubun\CascadeProjects\Thermal-Monitoring\thermal_data\raw_data
+
+This is the WINDOWS path format and should work automatically.
+
+If you see an error, make sure to use BACKSLASHES (\) not forward slashes (/)
+✓ Correct:  C:\Users\bubun\...
+✗ Wrong:    C:/Users/bubun/...
+
+
+🔧 MANUAL INSTALLATION (if setup.bat fails):
+============================================
+
+Open Command Prompt (Win+R, type "cmd", press Enter) and run:
+
+cd C:\Users\bubun\CascadeProjects\arduino-jupyter
+python -m pip install jupyter plotly pandas numpy ipywidgets notebook
+python -m jupyter nbextension enable --py widgetsnbextension
+python test_data_loader.py
+
+Then:
+jupyter notebook
+
+
+📋 CHECKLIST:
+============
+
+Before you start:
+□ Python is installed (version 3.7 or higher)
+□ You can run "python --version" in Command Prompt
+
+After setup.bat:
+□ No error messages appeared
+□ You see "Setup Complete!"
+
+When launching:
+□ Jupyter opens in your browser
+□ You can see thermal_viewer.ipynb in the file list
+□ Clicking it opens the notebook
+
+When using:
+□ All cells run without errors
+□ Directory loads your CSV files
+□ You can see the heatmap visualizations
+□ Previous/Next buttons work
+
+
+🐛 COMMON ISSUES:
+================
+
+Issue: "Python is not recognized"
+Fix: Install Python from python.org and check "Add to PATH"
+
+Issue: "pip is not recognized"
+Fix: Run: python -m ensurepip --upgrade
+
+Issue: Jupyter doesn't open in browser
+Fix: Copy the URL from Command Prompt (starts with http://localhost:8888)
+
+Issue: Widgets don't show in notebook
+Fix: Run: python -m jupyter nbextension enable --py widgetsnbextension
+      Then restart Jupyter
+
+Issue: "No files found"
+Fix: Check the directory path uses backslashes: C:\Users\...
+
+
+📞 NEED HELP?
+============
+
+1. Check INSTALLATION.md for detailed troubleshooting
+2. Make sure you're using Windows Command Prompt (not PowerShell)
+3. Try running as Administrator
+
+
+✅ SUCCESS INDICATORS:
+=====================
+
+You'll know everything works when:
+• setup.bat completes without errors
+• test_data_loader.py shows "All tests passed!"
+• Jupyter opens in your browser
+• You can load thermal CSV files
+• You see three heatmap panels (Frame 1, Frame 2, Delta)
+• Previous/Next buttons navigate through frames
+
+
+🎉 ENJOY YOUR THERMAL DATA VIEWER!
+==================================
